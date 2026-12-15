@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1280 600" width="1280" height="600" role="img" aria-labelledby="t">
+<title id="t">Visual Defect Inspection: learns from images of good parts only, marks what looks wrong and decides whether to accept, reject or send a part to a person.</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EAF3FA"/><stop offset=".55" stop-color="#D6E5F1"/><stop offset="1" stop-color="#C7DAEB"/></linearGradient>
+<radialGradient id="glow" cx="6.0%" cy="0.0%" r="55%"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".9"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow2" cx="100%" cy="100%" r="50%"><stop offset="0" stop-color="#8CB2DA" stop-opacity=".55"/><stop offset="1" stop-color="#8CB2DA" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity=".55"/></pattern>
+<linearGradient id="rule" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1280" y2="0"><stop offset="0" stop-color="#2F74D0"/><stop offset="1" stop-color="#2F74D0" stop-opacity="0"/></linearGradient>
+<clipPath id="round"><rect width="1280" height="600" rx="24"/></clipPath>
+
+</defs>
+
+<style>
+.serif{font-family:Georgia,'Iowan Old Style','Palatino Linotype','Times New Roman',serif}
+.mono{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.rise{animation:rise 1.3s cubic-bezier(.16,1,.3,1) both}
+.fade{animation:fade 1.6s cubic-bezier(.16,1,.3,1) both}
+.draw{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.2s cubic-bezier(.65,0,.35,1) .6s forwards}
+.pulse{animation:pulse 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.glowmove{animation:drift 14s ease-in-out infinite alternate}
+.d1{animation-delay:.1s}.d2{animation-delay:.3s}.d3{animation-delay:.5s}.d4{animation-delay:.75s}
+.d5{animation-delay:1s}.d6{animation-delay:1.25s}.d7{animation-delay:1.5s}.d8{animation-delay:1.8s}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(1.6)}}
+@keyframes drift{from{transform:translate(0,0)}to{transform:translate(-60px,24px)}}
+@media (prefers-reduced-motion:reduce){.rise,.fade,.pulse,.glowmove{animation:none}.draw{animation:none;stroke-dashoffset:0}}
+
+</style>
+<g clip-path="url(#round)">
+<rect width="1280" height="600" fill="url(#bg)"/>
+<rect class="glowmove" x="-80" y="-60" width="1440" height="720" fill="url(#glow)"/>
+<rect width="1280" height="600" fill="url(#glow2)"/>
+<g class="rise d1"><text x="64" y="84" class="mono " font-size="15" font-weight="700" fill="#2F74D0" text-anchor="start" letter-spacing="2" >04 · MANUFACTURING · QUALITY</text><text x="384" y="84" class="mono" font-size="15" font-weight="700" fill="#1B4F9C" letter-spacing="2">● LIVE DEMO · IN BROWSER</text></g>
+<text x="62" y="152" class="serif rise d2" font-size="50" font-weight="700" fill="#173A66">Visual Defect <tspan font-style="italic" font-weight="400" fill="#2F74D0">Inspection</tspan></text>
+<text x="64" y="196" class="sans rise d3" font-size="24" font-weight="500" fill="#4B6584" text-anchor="start" >Learns from images of good parts only, marks what looks</text>
+<text x="64" y="230" class="sans rise d3" font-size="24" font-weight="500" fill="#4B6584" text-anchor="start" >wrong, then accepts, rejects or sends it to a person.</text>
+<text x="64" y="272" class="mono rise d4" font-size="14" font-weight="700" fill="#7189A6" letter-spacing="1.5"><tspan fill="#2F74D0">BUILT ›</tspan> PATCHCORE → CONFORMAL THRESHOLDS → DRIFT CHECK → ONNX → BROWSER</text>
+<line x1="64" y1="298" x2="820" y2="298" stroke="#C3D6E8" stroke-width="1.5" pathLength="1" class="draw"/>
+<g class="rise d5"><text x="64" y="360" class="serif " font-size="50" font-weight="700" fill="#173A66" text-anchor="start" >99.02</text><text x="64" y="390" class="sans " font-size="16" font-weight="500" fill="#4B6584" text-anchor="start" >mean image AUROC on MVTec AD,</text><text x="64" y="412" class="sans " font-size="16" font-weight="500" fill="#4B6584" text-anchor="start" >reproducing the paper’s 99.0</text></g>
+<g class="rise d6"><text x="334" y="360" class="serif " font-size="50" font-weight="700" fill="#173A66" text-anchor="start" >1.05%</text><text x="334" y="390" class="sans " font-size="16" font-weight="500" fill="#4B6584" text-anchor="start" >defects missed on unseen images,</text><text x="334" y="412" class="sans " font-size="16" font-weight="500" fill="#4B6584" text-anchor="start" >for a 1% target set in advance</text></g>
+<g class="rise d7"><text x="604" y="360" class="serif " font-size="50" font-weight="700" fill="#173A66" text-anchor="start" >39/39</text><text x="604" y="390" class="sans " font-size="16" font-weight="500" fill="#4B6584" text-anchor="start" >browser decisions matched</text><text x="604" y="412" class="sans " font-size="16" font-weight="500" fill="#4B6584" text-anchor="start" >Python, with no server or upload</text></g>
+<g class="rise d7"><rect x="64.0" y="464" width="87.6" height="35" rx="17.5" fill="#FFFFFF" stroke="#C3D6E8" stroke-opacity="1"/><text x="107.8" y="488.3" class="sans" font-size="17" font-weight="600" fill="#1E4470" text-anchor="middle">Python</text></g>
+<g class="rise d7"><rect x="161.6" y="464" width="97.4" height="35" rx="17.5" fill="#FFFFFF" stroke="#C3D6E8" stroke-opacity="1"/><text x="210.3" y="488.3" class="sans" font-size="17" font-weight="600" fill="#1E4470" text-anchor="middle">PyTorch</text></g>
+<g class="rise d7"><rect x="269.0" y="464" width="117.0" height="35" rx="17.5" fill="#FFFFFF" stroke="#C3D6E8" stroke-opacity="1"/><text x="327.5" y="488.3" class="sans" font-size="17" font-weight="600" fill="#1E4470" text-anchor="middle">PatchCore</text></g>
+<g class="rise d7"><rect x="396.0" y="464" width="91.7" height="35" rx="17.5" fill="#FFFFFF" stroke="#C3D6E8" stroke-opacity="1"/><text x="441.9" y="488.3" class="sans" font-size="17" font-weight="600" fill="#1E4470" text-anchor="middle">DINOv2</text></g>
+<g class="rise d7"><rect x="497.7" y="464" width="122.0" height="35" rx="17.5" fill="#FFFFFF" stroke="#C3D6E8" stroke-opacity="1"/><text x="558.7" y="488.3" class="sans" font-size="17" font-weight="600" fill="#1E4470" text-anchor="middle">scikit-learn</text></g>
+<g class="rise d7"><rect x="629.7" y="464" width="156.4" height="35" rx="17.5" fill="#FFFFFF" stroke="#C3D6E8" stroke-opacity="1"/><text x="707.9" y="488.3" class="sans" font-size="17" font-weight="600" fill="#1E4470" text-anchor="middle">ONNX Runtime</text></g>
+<g class="rise d7"><rect x="64.0" y="509" width="118.0" height="35" rx="17.5" fill="#FFFFFF" stroke="#C3D6E8" stroke-opacity="1"/><text x="123.0" y="533.3" class="sans" font-size="17" font-weight="600" fill="#1E4470" text-anchor="middle">JavaScript</text></g>
+<g class="rise d7"><rect x="192.0" y="509" width="150.0" height="35" rx="17.5" fill="#FFFFFF" stroke="#C3D6E8" stroke-opacity="1"/><text x="267.0" y="533.3" class="sans" font-size="17" font-weight="600" fill="#1E4470" text-anchor="middle">WebAssembly</text></g>
+<g class="rise d7"><rect x="352.0" y="509" width="118.0" height="35" rx="17.5" fill="#FFFFFF" stroke="#C3D6E8" stroke-opacity="1"/><text x="411.0" y="533.3" class="sans" font-size="17" font-weight="600" fill="#1E4470" text-anchor="middle">Playwright</text></g>
+<g class="rise d7"><rect x="480.0" y="509" width="79.6" height="35" rx="17.5" fill="#FFFFFF" stroke="#C3D6E8" stroke-opacity="1"/><text x="519.8" y="533.3" class="sans" font-size="17" font-weight="600" fill="#1E4470" text-anchor="middle">pytest</text></g>
+<g class="rise d7"><rect x="569.6" y="509" width="158.4" height="35" rx="17.5" fill="#FFFFFF" stroke="#C3D6E8" stroke-opacity="1"/><text x="648.8" y="533.3" class="sans" font-size="17" font-weight="600" fill="#1E4470" text-anchor="middle">GitHub Actions</text></g>
+<g class="fade d3"><rect x="862" y="52" width="370" height="470" rx="20" fill="#FFFFFF" fill-opacity=".7" stroke="#C3D6E8"/></g>
+<g transform="translate(862,52)">
+<defs><radialGradient id="hot" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#1B4F9C" stop-opacity=".95"/><stop offset=".45" stop-color="#2F74D0" stop-opacity=".6"/><stop offset="1" stop-color="#8CB2DA" stop-opacity="0"/></radialGradient></defs>
+<text x="24" y="44" class="mono " font-size="12" font-weight="700" fill="#7189A6" text-anchor="start" letter-spacing="2" >ANOMALY HEATMAP</text>
+<rect x="35" y="70" width="300" height="230" rx="12" fill="#F4F8FC" stroke="#C3D6E8"/>
+<line x1="65" y1="70" x2="65" y2="300" stroke="#C3D6E8" stroke-opacity=".55"/>
+<line x1="95" y1="70" x2="95" y2="300" stroke="#C3D6E8" stroke-opacity=".55"/>
+<line x1="125" y1="70" x2="125" y2="300" stroke="#C3D6E8" stroke-opacity=".55"/>
+<line x1="155" y1="70" x2="155" y2="300" stroke="#C3D6E8" stroke-opacity=".55"/>
+<line x1="185" y1="70" x2="185" y2="300" stroke="#C3D6E8" stroke-opacity=".55"/>
+<line x1="215" y1="70" x2="215" y2="300" stroke="#C3D6E8" stroke-opacity=".55"/>
+<line x1="245" y1="70" x2="245" y2="300" stroke="#C3D6E8" stroke-opacity=".55"/>
+<line x1="275" y1="70" x2="275" y2="300" stroke="#C3D6E8" stroke-opacity=".55"/>
+<line x1="305" y1="70" x2="305" y2="300" stroke="#C3D6E8" stroke-opacity=".55"/>
+<line x1="35" y1="98.8" x2="335" y2="98.8" stroke="#C3D6E8" stroke-opacity=".55"/>
+<line x1="35" y1="127.5" x2="335" y2="127.5" stroke="#C3D6E8" stroke-opacity=".55"/>
+<line x1="35" y1="156.3" x2="335" y2="156.3" stroke="#C3D6E8" stroke-opacity=".55"/>
+<line x1="35" y1="185.0" x2="335" y2="185.0" stroke="#C3D6E8" stroke-opacity=".55"/>
+<line x1="35" y1="213.8" x2="335" y2="213.8" stroke="#C3D6E8" stroke-opacity=".55"/>
+<line x1="35" y1="242.5" x2="335" y2="242.5" stroke="#C3D6E8" stroke-opacity=".55"/>
+<line x1="35" y1="271.3" x2="335" y2="271.3" stroke="#C3D6E8" stroke-opacity=".55"/>
+<g class="fade d4"><rect x="95" y="150" width="180" height="100" rx="10" fill="#FFFFFF" stroke="#4B6584" stroke-width="2.5"/><rect x="115" y="128" width="40" height="24" rx="6" fill="#FFFFFF" stroke="#4B6584" stroke-width="2.5"/><rect x="165" y="128" width="40" height="24" rx="6" fill="#FFFFFF" stroke="#4B6584" stroke-width="2.5"/><rect x="215" y="128" width="40" height="24" rx="6" fill="#FFFFFF" stroke="#4B6584" stroke-width="2.5"/><path d="M228 168 l10 14 l-6 10 l12 16" fill="none" stroke="#4B6584" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<ellipse cx="236" cy="188" rx="62" ry="52" fill="url(#hot)" class="fade d6"/>
+<circle cx="236" cy="188" r="30" fill="none" stroke="#1B4F9C" stroke-width="2" class="pulse"/>
+<text x="300" y="96" class="mono fade d7" font-size="12" font-weight="700" fill="#1B4F9C" text-anchor="end" >SCORE 0.91</text>
+<text x="24" y="340" class="mono " font-size="12" font-weight="700" fill="#7189A6" text-anchor="start" letter-spacing="2" >DECISION</text>
+<g class="rise d8"><rect x="24" y="356" width="100" height="36" rx="18" fill="#FFFFFF" stroke="#C3D6E8"/><text x="74" y="379" class="sans " font-size="15" font-weight="700" fill="#1E4470" text-anchor="middle" >Accept</text></g>
+<g class="rise d8"><rect x="135" y="356" width="100" height="36" rx="18" fill="#FFFFFF" stroke="#C3D6E8"/><text x="185" y="379" class="sans " font-size="15" font-weight="700" fill="#1E4470" text-anchor="middle" >Review</text></g>
+<g class="rise d8"><rect x="246" y="356" width="100" height="36" rx="18" fill="#1B4F9C" stroke="#1B4F9C"/><text x="296" y="379" class="sans " font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle" >Reject</text></g>
+<text x="24" y="428" class="mono " font-size="12" font-weight="700" fill="#7189A6" text-anchor="start" letter-spacing="1" >LOW ── TWO THRESHOLDS ── HIGH</text>
+</g>
+<text x="1047.0" y="562" class="mono fade d8" font-size="12" font-weight="700" fill="#7189A6" text-anchor="middle" letter-spacing="2" >RUNS ON YOUR DEVICE · NO UPLOAD</text>
+</g>
+<rect x=".75" y=".75" width="1278.5" height="598.5" rx="23.5" fill="none" stroke="#C3D6E8" stroke-opacity="1" stroke-width="1.5"/>
+</svg>
