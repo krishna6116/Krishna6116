@@ -7,7 +7,7 @@
 <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity=".55"/></pattern>
 <linearGradient id="rule" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1280" y2="0"><stop offset="0" stop-color="#2F74D0"/><stop offset="1" stop-color="#2F74D0" stop-opacity="0"/></linearGradient>
 <clipPath id="round"><rect width="1280" height="560" rx="24"/></clipPath>
-<clipPath id="arch"><path d="M1021 56 A196 196 0 1 1 1020.99 56 Z"/></clipPath><clipPath id="cp0"><rect class="tc0" x="72" y="300" width="528" height="40"/></clipPath><clipPath id="cp1"><rect class="tc1" x="72" y="300" width="446" height="40"/></clipPath><clipPath id="cp2"><rect class="tc2" x="72" y="300" width="433" height="40"/></clipPath><clipPath id="cp3"><rect class="tc3" x="72" y="300" width="516" height="40"/></clipPath>
+<clipPath id="arch"><path d="M1021 56 A196 196 0 1 1 1020.99 56 Z"/></clipPath><clipPath id="cp0"><rect class="tc0" x="72" y="300" width="528" height="40"/></clipPath><clipPath id="cp1"><rect class="tc1" x="72" y="300" width="548" height="40"/></clipPath><clipPath id="cp2"><rect class="tc2" x="72" y="300" width="433" height="40"/></clipPath><clipPath id="cp3"><rect class="tc3" x="72" y="300" width="504" height="40"/></clipPath>
 </defs>
 
 <style>
@@ -31,13 +31,13 @@
 @keyframes tc0{0%,0.00%{transform:scaleX(0);animation-timing-function:steps(32)}9.00%,22.00%{transform:scaleX(1);animation-timing-function:steps(11)}24.50%,100%{transform:scaleX(0)}}
 .tl0{animation:tl0 14s linear infinite}.tc0{animation:tc0 14s infinite;transform-box:fill-box;transform-origin:left center}
 @keyframes tl1{0%,25.00%{opacity:0}25.01%,49.00%{opacity:1}49.01%,100%{opacity:0}}
-@keyframes tc1{0%,25.00%{transform:scaleX(0);animation-timing-function:steps(27)}34.00%,47.00%{transform:scaleX(1);animation-timing-function:steps(9)}49.50%,100%{transform:scaleX(0)}}
+@keyframes tc1{0%,25.00%{transform:scaleX(0);animation-timing-function:steps(36)}34.00%,47.00%{transform:scaleX(1);animation-timing-function:steps(12)}49.50%,100%{transform:scaleX(0)}}
 .tl1{animation:tl1 14s linear infinite}.tc1{animation:tc1 14s infinite;transform-box:fill-box;transform-origin:left center}
 @keyframes tl2{0%,50.00%{opacity:0}50.01%,74.00%{opacity:1}74.01%,100%{opacity:0}}
 @keyframes tc2{0%,50.00%{transform:scaleX(0);animation-timing-function:steps(27)}59.00%,72.00%{transform:scaleX(1);animation-timing-function:steps(9)}74.50%,100%{transform:scaleX(0)}}
 .tl2{animation:tl2 14s linear infinite}.tc2{animation:tc2 14s infinite;transform-box:fill-box;transform-origin:left center}
 @keyframes tl3{0%,75.00%{opacity:0}75.01%,99.00%{opacity:1}99.01%,100%{opacity:0}}
-@keyframes tc3{0%,75.00%{transform:scaleX(0);animation-timing-function:steps(33)}84.00%,97.00%{transform:scaleX(1);animation-timing-function:steps(11)}99.50%,100%{transform:scaleX(0)}}
+@keyframes tc3{0%,75.00%{transform:scaleX(0);animation-timing-function:steps(34)}84.00%,97.00%{transform:scaleX(1);animation-timing-function:steps(11)}99.50%,100%{transform:scaleX(0)}}
 .tl3{animation:tl3 14s linear infinite}.tc3{animation:tc3 14s infinite;transform-box:fill-box;transform-origin:left center}
 .caret{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
 @media (prefers-reduced-motion:reduce){.tl0{animation:none;opacity:1}.tc0{animation:none}.tl1,.tl2,.tl3{display:none}}
@@ -52,7 +52,7 @@
 <text x="72" y="92" class="mono rise d1" font-size="15" font-weight="700" fill="#2F74D0" text-anchor="start" letter-spacing="2" >PRODUCT MANAGEMENT · AI PRODUCT · DATA ANALYTICS</text>
 <text x="68" y="190" class="serif rise d2" font-size="88" font-weight="700" fill="#173A66" text-anchor="start" >Krishnakumar</text>
 <text x="68" y="280" class="serif rise d3" font-size="88" font-weight="400" fill="#2F74D0" text-anchor="start" font-style="italic">Balasundaram.</text>
-<g class="fade d5"><g class="tl0"><g clip-path="url(#cp0)"><text x="72" y="330" class="mono " font-size="25" font-weight="700" fill="#2F74D0" text-anchor="start" >Product-Minded Data &amp; AI Builder</text></g></g><g class="tl1"><g clip-path="url(#cp1)"><text x="72" y="330" class="mono " font-size="25" font-weight="700" fill="#2F74D0" text-anchor="start" >Aspiring AI Product Manager</text></g></g><g class="tl2"><g clip-path="url(#cp2)"><text x="72" y="330" class="mono " font-size="25" font-weight="700" fill="#2F74D0" text-anchor="start" >Data &amp; Operations Analytics</text></g></g><g class="tl3"><g clip-path="url(#cp3)"><text x="72" y="330" class="mono " font-size="25" font-weight="700" fill="#2F74D0" text-anchor="start" >From Factory Floor to AI Products</text></g></g></g>
+<g class="fade d5"><g class="tl0"><g clip-path="url(#cp0)"><text x="72" y="330" class="mono " font-size="25" font-weight="700" fill="#2F74D0" text-anchor="start" >Product-Minded Data &amp; AI Builder</text></g></g><g class="tl1"><g clip-path="url(#cp1)"><text x="72" y="330" class="mono " font-size="25" font-weight="700" fill="#2F74D0" text-anchor="start" >Engineer at heart, curious by nature</text></g></g><g class="tl2"><g clip-path="url(#cp2)"><text x="72" y="330" class="mono " font-size="25" font-weight="700" fill="#2F74D0" text-anchor="start" >Data &amp; Operations Analytics</text></g></g><g class="tl3"><g clip-path="url(#cp3)"><text x="72" y="330" class="mono " font-size="25" font-weight="700" fill="#2F74D0" text-anchor="start" >I build things people actually use</text></g></g></g>
 <text x="72" y="384" class="sans rise d5" font-size="25" font-weight="500" fill="#4B6584" text-anchor="start" >I turn operational data into decisions teams can trust.</text>
 <text x="72" y="432" class="mono rise d6" font-size="14" font-weight="700" fill="#7189A6" text-anchor="start" letter-spacing="2" >MS BUSINESS ANALYTICS &#x27;28 · UMASS AMHERST · ISENBERG</text>
 <g class="rise d2" style="animation-duration:1.6s">
