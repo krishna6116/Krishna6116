@@ -1,5 +1,5 @@
 <a href="https://github.com/krishna6116">
-<img src="./assets/hero-v4.svg" width="100%" alt="Krishnakumar Balasundaram. Data Analyst | Operations Analyst. Machine Learning & GenAI Enthusiast. Quality & Process Analytics. Turning Data into Business Impact. I turn raw operational data into data-driven decisions. MS Business Analytics '28, UMass Amherst, Isenberg. Domains: Manufacturing, Healthcare Operations, Supply Chain & Inventory Planning.">
+<img src="./assets/hero-v5.svg" width="100%" alt="Krishnakumar Balasundaram. Data Analyst | Operations Analyst. Machine Learning & GenAI Enthusiast. Quality & Process Analytics. Turning Data into Business Impact. I turn raw operational data into data-driven decisions. MS Business Analytics '28, UMass Amherst, Isenberg. Domains: Manufacturing, Healthcare Operations, Supply Chain & Inventory Planning.">
 </a>
 
 <p align="center">
