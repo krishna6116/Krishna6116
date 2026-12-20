@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1280 560" width="1280" height="560" role="img" aria-labelledby="t">
-<title id="t">About: AI, Data and Operations Analytics professional with 2+ years of hands-on industry experience, turning raw data into clear, data-driven decisions.</title>
+<title id="t">About: Engineer turned product-minded data and AI builder with 2+ years in manufacturing operations. MS Business Analytics candidate at UMass Amherst, seeking Summer 2027 Product Management, AI Product Management and Data Analytics internships.</title>
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EAF3FA"/><stop offset=".55" stop-color="#D6E5F1"/><stop offset="1" stop-color="#C7DAEB"/></linearGradient>
 <radialGradient id="glow" cx="6.0%" cy="0.0%" r="55%"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".9"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
@@ -33,16 +33,17 @@
 <rect width="1280" height="560" fill="url(#bg)"/>
 <rect class="glowmove" x="-80" y="-60" width="1440" height="680" fill="url(#glow)"/>
 <rect width="1280" height="560" fill="url(#glow2)"/>
-<text x="64" y="100" class="serif rise d1" font-size="34" font-weight="400" fill="#173A66" text-anchor="start">AI, Data &amp; Operations Analytics</text>
-<text x="64" y="146" class="serif rise d2" font-size="34" font-weight="400" fill="#173A66" text-anchor="start">professional with 2+ years of</text>
-<text x="64" y="192" class="serif rise d3" font-size="34" font-weight="400" fill="#173A66" text-anchor="start">hands-on industry experience,</text>
-<text x="64" y="238" class="serif rise d4" font-size="34" font-weight="400" fill="#173A66" text-anchor="start">turning raw data into clear,</text>
-<text x="64" y="284" class="serif rise d4" font-size="34" font-style="italic" fill="#2F74D0">data-driven decisions.</text>
-<text x="64" y="348" class="sans rise d5" font-size="21" font-weight="500" fill="#4B6584" text-anchor="start">Started in production and quality control, turning KPI gaps</text>
-<text x="64" y="380" class="sans rise d5" font-size="21" font-weight="500" fill="#4B6584" text-anchor="start">into fixes with engineering teams. Now an MS Business</text>
-<text x="64" y="412" class="sans rise d5" font-size="21" font-weight="500" fill="#4B6584" text-anchor="start">Analytics candidate at UMass Amherst, open to Product</text>
-<text x="64" y="444" class="sans rise d5" font-size="21" font-weight="500" fill="#4B6584" text-anchor="start">Management, AI and Analyst internships in any industry.</text>
-<g class="rise d3"><rect x="770" y="48" width="450" height="149" rx="18" fill="#FFFFFF" fill-opacity=".72" stroke="#C3D6E8"/><text x="794" y="82" class="mono " font-size="13" font-weight="700" fill="#2F74D0" text-anchor="start" letter-spacing="2">EDUCATION</text><text x="794" y="113" class="serif " font-size="23" font-weight="700" fill="#173A66" text-anchor="start">Master’s in Business Analytics</text><text x="794" y="141" class="sans " font-size="18" font-weight="500" fill="#4B6584" text-anchor="start">UMass Amherst, Isenberg</text><text x="794" y="169" class="sans " font-size="18" font-weight="500" fill="#4B6584" text-anchor="start">Bachelor’s in Mechanical Engineering</text></g>
+<text x="64" y="100" class="serif rise d1" font-size="34" font-weight="400" fill="#173A66" text-anchor="start">Engineer turned product-minded</text>
+<text x="64" y="146" class="serif rise d2" font-size="34" font-weight="400" fill="#173A66" text-anchor="start">data &amp; AI builder. 2+ years on</text>
+<text x="64" y="192" class="serif rise d3" font-size="34" font-weight="400" fill="#173A66" text-anchor="start">factory floors taught me to</text>
+<text x="64" y="238" class="serif rise d4" font-size="34" font-weight="400" fill="#173A66" text-anchor="start">build what’s useful, not just</text>
+<text x="64" y="284" class="serif rise d4" font-size="34" font-style="italic" fill="#2F74D0">what’s impressive.</text>
+<text x="64" y="348" class="sans rise d5" font-size="21" font-weight="500" fill="#4B6584" text-anchor="start">Went from production &amp; QC intern to Assistant</text>
+<text x="64" y="380" class="sans rise d5" font-size="21" font-weight="500" fill="#4B6584" text-anchor="start">Manager, then ops analyst. Now an MS Business</text>
+<text x="64" y="412" class="sans rise d5" font-size="21" font-weight="500" fill="#4B6584" text-anchor="start">Analytics candidate at UMass Amherst, building</text>
+<text x="64" y="444" class="sans rise d5" font-size="21" font-weight="500" fill="#4B6584" text-anchor="start">end-to-end AI projects and seeking Summer 2027</text>
+<text x="64" y="476" class="sans rise d5" font-size="21" font-weight="500" fill="#4B6584" text-anchor="start">PM, AI PM &amp; Data Analytics roles.</text>
+<g class="rise d3"><rect x="770" y="48" width="450" height="149" rx="18" fill="#FFFFFF" fill-opacity=".72" stroke="#C3D6E8"/><text x="794" y="82" class="mono " font-size="13" font-weight="700" fill="#2F74D0" text-anchor="start" letter-spacing="2">EDUCATION</text><text x="794" y="113" class="serif " font-size="23" font-weight="700" fill="#173A66" text-anchor="start">Master’s in Business Analytics</text><text x="794" y="141" class="sans " font-size="18" font-weight="500" fill="#4B6584" text-anchor="start">UMass Amherst, Isenberg · May 2028</text><text x="794" y="169" class="sans " font-size="18" font-weight="500" fill="#4B6584" text-anchor="start">Bachelor’s in Mechanical Engineering</text></g>
 <g class="rise d4"><rect x="770" y="213" width="450" height="155" rx="18" fill="#FFFFFF" fill-opacity=".72" stroke="#C3D6E8"/><text x="794" y="247" class="mono " font-size="13" font-weight="700" fill="#2F74D0" text-anchor="start" letter-spacing="2">FUN FACT</text><text x="794" y="278" class="serif " font-size="23" font-weight="700" fill="#173A66" text-anchor="start">Hobby wildlife photographer who</text><text x="794" y="309" class="serif " font-size="23" font-weight="700" fill="#173A66" text-anchor="start">tracks big cats in the wild, and a</text><text x="794" y="340" class="serif " font-size="23" font-weight="700" fill="#173A66" text-anchor="start">passionate traveller.</text></g>
 <g class="rise d5"><rect x="770" y="384" width="450" height="118" rx="18" fill="#FFFFFF" fill-opacity=".72" stroke="#C3D6E8"/><text x="794" y="418" class="mono " font-size="13" font-weight="700" fill="#2F74D0" text-anchor="start" letter-spacing="2">BEYOND WORK</text><text x="794" y="446" class="sans " font-size="18" font-weight="500" fill="#4B6584" text-anchor="start">Organised plastic clean-up drives in</text><text x="794" y="474" class="sans " font-size="18" font-weight="500" fill="#4B6584" text-anchor="start">Mudumalai and Anamalai Tiger Reserves.</text></g>
 </g>
