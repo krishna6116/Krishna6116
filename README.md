@@ -4,11 +4,9 @@
 
 <p align="center">
 <a href="https://www.linkedin.com/in/krishnakumar-balasundaram-3a92b6422"><img src="https://img.shields.io/badge/LinkedIn-krishnakumar--balasundaram-2F74D0?style=for-the-badge&labelColor=173A66&logo=linkedin&logoColor=white" alt="LinkedIn profile"></a>
+<a href="https://krishna-digital-storybook.lovable.app/"><img src="https://img.shields.io/badge/Portfolio-Krishna_Digital_Storybook-2F74D0?style=for-the-badge&labelColor=173A66&logo=googlechrome&logoColor=white" alt="Personal portfolio website"></a>
 <a href="mailto:kribalasund@umass.edu"><img src="https://img.shields.io/badge/Email-kribalasund@umass.edu-2F74D0?style=for-the-badge&labelColor=173A66&logo=gmail&logoColor=white" alt="Email kribalasund@umass.edu"></a>
 <a href="https://github.com/krishna6116?tab=repositories"><img src="https://img.shields.io/badge/Projects-All_repositories-2F74D0?style=for-the-badge&labelColor=173A66&logo=github&logoColor=white" alt="My projects"></a>
-<!-- [ADD: portfolio URL] Uncomment once your portfolio site is published:
-<a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-My_site-1B4F9C?style=for-the-badge&labelColor=173A66&logo=githubpages&logoColor=white" alt="Portfolio"></a>
--->
 </p>
 
 <img src="./assets/title-about.svg" width="100%" alt="01 About: Hello, I'm Krishnakumar.">
