@@ -4,7 +4,6 @@
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EAF3FA"/><stop offset=".55" stop-color="#D6E5F1"/><stop offset="1" stop-color="#C7DAEB"/></linearGradient>
 <radialGradient id="glow" cx="6%" cy="0%" r="55%"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".9"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
 <radialGradient id="glow2" cx="100%" cy="100%" r="50%"><stop offset="0" stop-color="#8CB2DA" stop-opacity=".55"/><stop offset="1" stop-color="#8CB2DA" stop-opacity="0"/></radialGradient>
-<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity=".55"/></pattern>
 <clipPath id="round"><rect width="1280" height="830" rx="24"/></clipPath>
 </defs>
 <style>
@@ -17,7 +16,6 @@
 </style>
 <g clip-path="url(#round)">
 <rect width="1280" height="830" fill="url(#bg)"/>
-<rect width="1280" height="830" fill="url(#grid)"/>
 <rect width="1280" height="830" fill="url(#glow)"/>
 <rect width="1280" height="830" fill="url(#glow2)"/>
 <text x="56" y="74" class="mono rise d1" font-size="15" font-weight="700" fill="#2F74D0" letter-spacing="1.6">CORE STRENGTHS</text>
