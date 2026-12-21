@@ -62,4 +62,4 @@
 <a href="https://github.com/krishna6116?tab=repositories"><img src="https://img.shields.io/badge/GitHub-All_repositories-2F74D0?style=for-the-badge&labelColor=173A66&logo=github&logoColor=white" alt="All repositories"></a>
 </p>
 
-<img src="./assets/footer.svg" width="100%" alt="Krishnakumar: turning raw operational data into data-driven decisions.">
+<img src="./assets/footer.svg" width="100%" alt="Krishnakumar: The forest taught me patience. The factory taught me precision. Now I build AI with both.">
