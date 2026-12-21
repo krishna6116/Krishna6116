@@ -1,5 +1,5 @@
 <a href="https://github.com/krishna6116">
-<img src="./assets/hero-v5.svg" width="100%" alt="Krishnakumar Balasundaram. Product Management, AI Product and Data Analytics. Product-minded data and AI builder, turning messy operations problems into AI products. MS Business Analytics '28, UMass Amherst, Isenberg. Based in Amherst, MA. Domains: Manufacturing, Healthcare, Supply Chain, Tech.">
+<img src="./assets/hero-v5.svg" width="100%" alt="Krishnakumar Balasundaram. Product Management, AI Product and Data Analytics. Product-minded data and AI builder. Operations problems in. AI solutions out. MS Business Analytics '28, UMass Amherst, Isenberg. Based in Amherst, MA. Domains: Manufacturing, Healthcare, Supply Chain, Tech.">
 </a>
 
 <p align="center">
